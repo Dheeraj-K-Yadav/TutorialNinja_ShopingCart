@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [All Test Suite]" guice-stage="DEVELOPMENT">
+    <test thread-count="5" name="F:/Spring boot Project intelije/TutorialNinja_ShopingCart(failed)">
+        <classes>
+            <class name="TestCase_Execute.AccountTest">
+                <methods>
+                    <include name="browserSetup"/>
+                    <include name="validateMy_Account"/>
+                    <include name="terDown"/>
+                </methods>
+            </class> <!-- TestCase_Execute.AccountTest -->
+            <class name="TestCase_Execute.passwordTest">
+                <methods>
+                    <include name="browserSetup"/>
+                    <include name="changePassword"/>
+                    <include name="terDown"/>
+                </methods>
+            </class> <!-- TestCase_Execute.passwordTest -->
+            <class name="TestCase_Execute.edit_AccountTest">
+                <methods>
+                    <include name="browserSetup"/>
+                    <include name="editAccount"/>
+                    <include name="terDown"/>
+                </methods>
+            </class> <!-- TestCase_Execute.edit_AccountTest -->
+            <class name="TestCase_Execute.addressBookTest">
+                <methods>
+                    <include name="browserSetup"/>
+                    <include name="checkAddress"/>
+                    <include name="terDown"/>
+                </methods>
+            </class> <!-- TestCase_Execute.addressBookTest -->
+        </classes>
+    </test> <!-- F:/Spring boot Project intelije/TutorialNinja_ShopingCart(failed) -->
+</suite> <!-- Failed suite [All Test Suite] -->

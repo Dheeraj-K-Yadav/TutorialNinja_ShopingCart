@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true" name="F:/Spring boot Project intelije/TutorialNinja_ShopingCart">
+        <classes>
+            <class name="TestCase_Execute.AccountTest">
+                <methods>
+                    <include name="validateMy_Account"/>
+                </methods>
+            </class>
+            <class name="TestCase_Execute.RegisterTest">
+                <methods>
+                    <include name="userRegistrationValidCredeancial"/>
+                </methods>
+            </class>
+            <class name="TestCase_Execute.addressBookTest">
+                <methods>
+                    <include name="checkAddress"/>
+                </methods>
+            </class>
+            <class name="TestCase_Execute.edit_AccountTest">
+                <methods>
+                    <include name="editAccount"/>
+                </methods>
+            </class>
+            <class name="TestCase_Execute.loginTest">
+                <methods>
+                    <include name="ValidLoginTest"/>
+                </methods>
+            </class>
+            <class name="TestCase_Execute.passwordTest">
+                <methods>
+                    <include name="changePassword"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
